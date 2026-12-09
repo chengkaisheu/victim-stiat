@@ -19,7 +19,7 @@ define([
                 height: 7
             },
             media: [
-                {image: 'jordan.jpg'}
+                {image: window.jordanImageURL}
             ],
             css: {
                 color: '#31b404',
