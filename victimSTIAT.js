@@ -23,7 +23,11 @@ define([
             ],
             css: {
                 color: '#31b404',
-                'font-size': '3em'
+                'font-size': '3em',
+                'width': '200px',
+                'height': 'auto',
+                'max-height': '250px',
+                'object-fit': 'contain'
             }
         },
 
