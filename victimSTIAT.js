@@ -76,7 +76,7 @@ define([
         },
 
         base_url: {
-            image: 'https://chengkaisheu.github.io/victim-stiat/'
+            image: ''
         }
 
     });
